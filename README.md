@@ -1,1 +1,1 @@
-Chattrix App
+~ Chattrix App
