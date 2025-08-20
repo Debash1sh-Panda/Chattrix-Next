@@ -52,21 +52,11 @@ export default function Home() {
           </p>
 
           <div className="relative w-[200px] h-[200px] sm:w-[250px] sm:h-[250px] md:w-[200px] md:h-[200px] lg:w-[350px] lg:h-[350px] mt-4">
-            {/* <div className="absolute top-0 left-0 w-full h-full bg-blue-500 clip-path-pentagon transform rotate-12"></div> */}
+            <div className="absolute top-0 left-0 w-full h-full bg-blue-500 clip-path-pentagon transform rotate-12"></div>
           </div>
         </div>
 
-        <div
-          style={{
-            clipPath: "inset(20px 30px 40px 10px)",
-            backgroundColor: "blue", // The triangle is blue
-            color: "red", // Text inside will be red
-            width: "100px", // You should give width
-            height: "100px", // and height, otherwise it won’t show properly
-          }}
-        >
-          ▲
-        </div>
+        
 
         <div className="bg-white md:p-10 p-5 rounded-2xl shadow-md md:w-[40vw] w-[320px]">
           <h1 className="mb-6 text-2xl font-semibold text-black">
